@@ -1,0 +1,6 @@
+version: '3'
+services:
+  web:
+    image: node:18
+    environment:
+      - PORT=3000
