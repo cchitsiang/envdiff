@@ -1,4 +1,5 @@
 use std::collections::{HashMap, HashSet};
+#[cfg(test)]
 use std::path::PathBuf;
 
 use crate::types::{Context, EnvReference, Issue, RefKind, Severity, SourceLocation};
